@@ -24,7 +24,7 @@ dependencies {
 
     // AWS Advanced JDBC Wrapper (内部コネクションプールに HikariCP を使用)
     implementation("software.amazon.jdbc:aws-advanced-jdbc-wrapper:4.6.0")
-    implementation("org.postgresql:postgresql:42.7.14")
+    implementation("org.postgresql:postgresql:42.7.15")
     implementation("com.zaxxer:HikariCP")
 
     testImplementation("org.springframework.boot:spring-boot-starter-test")
