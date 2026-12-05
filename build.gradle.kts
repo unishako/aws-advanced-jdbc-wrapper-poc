@@ -20,7 +20,7 @@ dependencies {
     implementation("org.seasar.doma:doma-core:3.15.0")
     // スターターが引き込む doma-slf4j は 3.11.1 のため、doma-core とそろえる
     implementation("org.seasar.doma:doma-slf4j:3.15.0")
-    annotationProcessor("org.seasar.doma:doma-processor:3.15.0")
+    annotationProcessor("org.seasar.doma:doma-processor:3.16.0")
 
     // AWS Advanced JDBC Wrapper (内部コネクションプールに HikariCP を使用)
     implementation("software.amazon.jdbc:aws-advanced-jdbc-wrapper:4.6.0")
