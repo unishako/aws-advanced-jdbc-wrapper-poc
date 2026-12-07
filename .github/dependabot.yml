@@ -5,6 +5,11 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      # Doma の core / slf4j / processor は、バージョンが違うと起動できない (DOMA0003) ため、1 つの PR にまとめる
+      doma:
+        patterns:
+          - "org.seasar.doma:*"
   - package-ecosystem: github-actions
     directory: /
     schedule:
