@@ -3,7 +3,7 @@
 # - test   : DB(Writer/Reader)に接続するテストを実行 (compose の app-test から使用)
 # - failover-test: フェイルオーバーのテストを実行 (compose の app-failover-test から使用)
 # - runtime: 実行用イメージ
-FROM gradle:9.9.2-jdk25 AS build
+FROM gradle:9.9.3-jdk25 AS build
 WORKDIR /workspace
 COPY settings.gradle.kts build.gradle.kts ./
 COPY src src
